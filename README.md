@@ -21,15 +21,15 @@ Las imágenes publicadas son:
 - **dark** Versión con interfaz en modo oscuro.
 
 # Repositorio en Docker Hub:
-gonzalogrc/registro-mantenimiento-equipos
+gonzalogrc2026/registro-mantenimiento-equipos
 
 # Ejecución
 
 - Descargar la imagen
-  docker pull gonzalogrc/registro-mantenimiento-equipos:latest
+  docker pull gonzalogrc2026/registro-mantenimiento-equipos:latest
 
 - Ejecutar el contenedor
-  docker run -d -p 5008:5008 --name mantenimiento gonzalogrc/registro-mantenimiento-equipos:latest
+  docker run -d -p 5008:5008 --name mantenimiento gonzalogrc2026/registro-mantenimiento-equipos:latest
 
 - Visualizar desde el navegador
   http://localhost:5008
