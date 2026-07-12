@@ -1,0 +1,9 @@
+TITLE='Registro de mantenimiento de equipos'
+EMOJI='🔧'
+SCENARIO='Un área de infraestructura necesita registrar mantenimientos preventivos y correctivos de equipos tecnológicos, como servidores, routers, laptops o estaciones de trabajo. La aplicación permite guardar el equipo atendido, la actividad realizada y el costo asociado. En una instalación monolítica sobre Ubuntu Server, el mantenimiento del software también se convierte en una tarea operativa: activar el entorno virtual, ejecutar el proceso, cuidar el puerto y respaldar la base de datos local. El estudiante debe analizar cómo estos elementos se relacionan con la administración de servicios del sistema operativo y qué problemas aparecen al replicar el sistema. El caso invita a comparar la instalación directa con una versión usando Docker.'
+PORT=5008
+DB_NAME='mantenimiento.db'
+FIELDS=[('equipo', 'Equipo', 'text'), ('actividad', 'Actividad', 'text'), ('costo', 'Costo', 'number')]
+SEED=[('Servidor A', 'Limpieza preventiva', 120), ('Router B', 'Cambio de fuente', 90), ('Laptop C', 'Actualización SSD', 240)]
+SUMMARY_COL='costo'
+SUMMARY_LABEL='Costo total'
