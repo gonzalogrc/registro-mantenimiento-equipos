@@ -9,9 +9,11 @@
 
 # Versiones del proyecto:
 
-**main** | Versión original del proyecto con la interfaz estándar.
-**interfaz oscura** | Implementa una interfaz en modo oscuro modificando el archivo `static/style.css` 
-                      e incorpora un nuevo registro modificando el archivo `config.py`. 
+| Rama | Descripción |
+|------|-------------|
+| **main** | Versión original del proyecto. |
+| **interfaz-oscura** | Implementa una interfaz en modo oscuro modificando el archivo `static/style.css` e incorpora un nuevo registro modificando el archivo `config.py`.  |
+
 
 # Docker Hub
 
