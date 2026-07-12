@@ -4,6 +4,6 @@ SCENARIO='Un área de infraestructura necesita registrar mantenimientos preventi
 PORT=5008
 DB_NAME='mantenimiento.db'
 FIELDS=[('equipo', 'Equipo', 'text'), ('actividad', 'Actividad', 'text'), ('costo', 'Costo', 'number')]
-SEED=[('Servidor A', 'Limpieza preventiva', 120), ('Router B', 'Cambio de fuente', 90), ('Laptop C', 'Actualización SSD', 240)]
+SEED=[('Servidor A', 'Limpieza preventiva', 120), ('Router B', 'Cambio de fuente', 90), ('Laptop C', 'Actualización SSD', 240), ('Lenovo ThinkPad X1 Carbon', 'Reemplazo de batería original', 520)]
 SUMMARY_COL='costo'
 SUMMARY_LABEL='Costo total'
